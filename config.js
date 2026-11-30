@@ -21,7 +21,7 @@ textoUbicacion2: "",
 
   // --- FORMULARIO ---
   textoForm: "Tu presencia es lo más importante",
-  textoFormSub: "No olvides confirmar asistencia antes del 17 de diciembre.",
+  textoFormSub: "No olvides confirmar asistencia antes del 11 de diciembre.",
   maxInvitados: 5,
   scriptFormUrl: "https://script.google.com/macros/library/d/1SVJ6sES1QMXE4q3ecyOgMADMCdKVELqnQGLHFYjXv4EKvyKpjhMVEKi_/1",
 
