@@ -26,7 +26,7 @@ textoUbicacion2: "",
   scriptFormUrl: "https://script.google.com/macros/library/d/1SVJ6sES1QMXE4q3ecyOgMADMCdKVELqnQGLHFYjXv4EKvyKpjhMVEKi_/1",
 
   // --- AUDIO ---
-  archivoAudio: "./pequenopez.mp3",
+  archivoAudio: "./pequenop.mp3",
 
   // --- COLORES ---
   colores: {
