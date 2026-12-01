@@ -23,7 +23,7 @@ textoUbicacion2: "",
   textoForm: "Tu presencia es lo más importante",
   textoFormSub: "No olvides confirmar asistencia antes del 11 de diciembre.",
   maxInvitados: 5,
-  scriptFormUrl: "https://script.google.com/macros/library/d/1SVJ6sES1QMXE4q3ecyOgMADMCdKVELqnQGLHFYjXv4EKvyKpjhMVEKi_/1",
+  scriptFormUrl: "https://script.google.com/macros/s/AKfycbyFkunZYchiaaFglaftcUkzw6QZWAkmRmwnjx_9vzCCXgNYOxJN5Z3-_UPvPK1UVBKT/exec",
 
   // --- AUDIO ---
   archivoAudio: "./pequenop.mp3",
