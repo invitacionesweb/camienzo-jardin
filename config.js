@@ -10,7 +10,7 @@ const CONFIG = {
   subtitulo: "Mis 2 añitos · 19.12.26",
 
   // --- FECHA PARA EL CONTADOR (ISO 8601) ---
-  fechaContador: "2026-12-19T10:00:00",
+  fechaContador: "2026-12-19T16:00:00",
 
   // --- UBICACIÓN ---
 textoUbicacion: "¡Cumplo 2 añitos y quiero festejarlo con vos! 🦖 <br> Te espero el sábado 19 de diciembre  <br> a las 16:00 hs <br> Sum club River plate - entrada por Sáenz valiente y Figueroa alcorta.",
